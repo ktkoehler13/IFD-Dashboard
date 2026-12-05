@@ -1442,8 +1442,6 @@ function drawDispYoy() {
     [['category'], ['n2024', 'int'], ['n2025', 'int'], ['n2026', 'int'], ['chg_vs_2025_pct', 'spct'], ['chg_vs_2024_pct', 'spct']]);
   setup('sel-darea', A, 'area', ['901 area', '902 area', '903 area', '904 area', 'First-due area not known'], 'tb-darea',
     [['category'], ['n2025', 'int'], ['n2026', 'int'], ['chg_vs_2025_pct', 'spct']]);
-  if (ok('dispatch_yoy')) { const y = dash.data('dispatch_yoy').data, all = y.find(r => r.category === 'All incidents'), t = document.getElementById('dyoy-title');
-    const up = y.filter(r => !['All incidents', 'Send E / Send N', 'Not recorded'].includes(r.category) && r.chg_vs_2025_pct != null && r.n2025 >= 100).sort((a, b) => b.chg_vs_2025_pct - a.chg_vs_2025_pct);
 }
 function drawTeasers() {
   // Demand
