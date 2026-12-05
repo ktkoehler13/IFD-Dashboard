@@ -245,13 +245,13 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
     <h2 class="ifd-sec">Dive deeper</h2>
     <div class="ifd-teasers">
       <div class="ifd-card ifd-teaser" data-go="demand" role="link" tabindex="0" id="tz-demand-card">
-        <h3>Calls have risen every year</h3>
+        <h3>Incidents per year, 2021–2026</h3>
         <p class="ifd-note">Incidents per year; 2026 is actual to date (solid) plus the projection (dotted).</p>
         <div class="ifd-chart ifd-chart-sm" id="tz-demand" data-source="annual"></div>
         <span class="ifd-more">See Demand →</span>
       </div>
       <div class="ifd-card ifd-teaser" data-go="response" role="link" tabindex="0" id="tz-response-card">
-        <h3>When the first-due engine is busy, help takes longer</h3>
+        <h3>Response time, first-due engine available vs. on another call</h3>
         <p class="ifd-note">Dispatch to first engine on scene, typical call (median) and 90% of calls.</p>
         <div class="ifd-chart ifd-chart-sm" id="tz-response" data-source="first_due"></div>
         <div class="ifd-legend" id="tz-response-lg"></div>
@@ -264,7 +264,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
         <span class="ifd-more">See Workload →</span>
       </div>
       <div class="ifd-card ifd-teaser" data-go="time" role="link" tabindex="0" id="tz-time-card">
-        <h3>Most calls come in one twelve-hour daytime window</h3>
+        <h3>Incidents by hour of day, 2026</h3>
         <p class="ifd-note">2026 incidents by hour of day; the busiest twelve-hour window is highlighted.</p>
         <div class="ifd-chart ifd-chart-sm" id="tz-time" data-source="hourly"></div>
         <span class="ifd-more">See Time and overlap →</span>
@@ -277,7 +277,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
   <section class="ifd-page" id="dispatch" hidden>
     <div class="ifd-grid">
       <div class="ifd-card ifd-wide" id="card-dyoy">
-        <h3 id="dyoy-title">How dispatches changed, 2024 to 2026</h3>
+        <h3 id="dyoy-title">Dispatches by category, 2024–2026</h3>
         <p class="ifd-note">Incidents by dispatch category, January 1 – November 28 of each year. Dispatch type is in the records from 2024 on, so earlier years cannot be compared.</p>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">One count per incident, by the call type the 911 center dispatched, grouped as on the first tab. In 2024 and 2025, <span data-source="dispatch_facts" data-field="value" data-where="metric=yoy_nr_2024" data-fmt="int">—</span> and <span data-source="dispatch_facts" data-field="value" data-where="metric=yoy_nr_2025" data-fmt="int">—</span> incidents (<span data-source="dispatch_facts" data-field="value" data-where="metric=yoy_nr_2024_pct" data-fmt="pct">—</span> and <span data-source="dispatch_facts" data-field="value" data-where="metric=yoy_nr_2025_pct" data-fmt="pct">—</span>) have no dispatch type recorded; every 2026 incident has one. They are shown as "Not recorded" and not assigned to a category. Most of them were medical calls on scene, so the increases for 2026 are overstated by up to that much: if every unrecorded 2025 call had been a medical dispatch, medical calls (illness and injury together, <span data-source="dispatch_facts" data-field="value" data-where="metric=yoy_med_chg_pct" data-fmt="spct">—</span>) would be up <span data-source="dispatch_facts" data-field="value" data-where="metric=yoy_med_chg_low_pct" data-fmt="spct">—</span>. SEND E and SEND N calls are shared between the two medical rows as described on the first tab. A change is not shown where the earlier year has fewer than 30 incidents.</p>
@@ -329,14 +329,14 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
   <section class="ifd-page" id="demand" hidden>
     <div class="ifd-grid">
       <div class="ifd-card" id="card-window">
-        <h3>Calls have risen every year since 2021</h3>
+        <h3>Incidents per year, 2021–2026</h3>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">Full calendar years 2021–2025. For 2026 the solid part is actual incidents through November 28 and the dotted outline above it is the projected remainder to December 31. 2021 volume was depressed by COVID-19. Like-for-like comparisons of 2026 with earlier years use the same January 1 – November 28 window, shown in the table below.</p>
         </details>
         <div class="ifd-chart" id="ch-window" data-source="annual"></div>
       </div>
       <div class="ifd-card" id="card-monthly">
-        <h3>Call volume peaks in early fall</h3>
+        <h3>Incidents by month</h3>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">November 2026 covers the 1st through the 28th, so its point is partial. The vertical axis starts at 350, not zero, so month-to-month differences look larger than they are. Autumn is the busiest season, which is why a flat run rate understates the year.</p>
         </details>
@@ -346,7 +346,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
     </div>
     <div class="ifd-grid">
       <div class="ifd-card" id="card-proj">
-        <h3>2026 is on pace for about <span data-source="metrics" data-field="value" data-where="metric=projected_2026" data-fmt="int">—</span> incidents</h3>
+        <h3>2026 year-end projection</h3>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">2026 to date, plus what 2025 recorded for the rest of the year, grown by the rate measured over the same window. Assumes no change to staffing, service area, apparatus or dispatch protocol.</p>
         </details>
@@ -359,7 +359,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
         <p class="ifd-note" style="margin-top:var(--cds-gap-sm)">A flat run rate would give <span data-source="metrics" data-field="value" data-where="metric=flat_projection_2026" data-fmt="int">—</span>, <span data-source="metrics" data-field="value" data-where="metric=projection_gap" data-fmt="int">—</span> fewer, because it ignores the autumn peak. The full 2025 total was <span data-source="metrics" data-field="value" data-where="metric=full_2025" data-fmt="int">—</span>.</p>
       </div>
       <div class="ifd-card" id="card-annual">
-        <h3>Growth has ranged from about 2% to 8% a year</h3>
+        <h3>Incidents by year and change, same window</h3>
         <p class="ifd-note">Compound growth 2022–2025 (full years): <span data-source="metrics" data-field="value" data-where="metric=cagr_2022_2025_pct" data-fmt="pct">—</span> a year. Including the COVID-affected 2021 base it would read <span data-source="metrics" data-field="value" data-where="metric=cagr_2021_2025_pct" data-fmt="pct">—</span>, which overstates the trend.</p>
         <table data-source="annual" data-row-key="year"><thead><tr><th data-field="year" data-fmt="year">Year</th><th data-field="full_year" data-fmt="int" class="num">Full year</th><th data-field="same_window" data-fmt="int" class="num">Jan 1 – Nov 28</th><th data-field="change_vs_prior" data-fmt="spct" class="num">Change vs prior year, same window</th></tr></thead><tbody></tbody></table>
       </div>
@@ -367,7 +367,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
 
     <div class="ifd-grid">
       <div class="ifd-card ifd-wide" id="card-p5">
-        <h3>By 2031, incidents could reach about <span data-source="metrics" data-field="value" data-where="metric=p5_central_2031" data-fmt="int">—</span> a year</h3>
+        <h3>Five-year incident projection, 2026–2031</h3>
         <p class="ifd-lead">A range, not a forecast: the central line repeats the average growth of the last three years.</p>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">A range, not a forecast. All three scenarios start from the 2026 year-end projection of <span data-source="metrics" data-field="value" data-where="metric=p5_base_2026" data-fmt="int">—</span>. <b>Low</b>: <span data-source="metrics" data-field="value" data-where="metric=p5_low_rate_pct" data-fmt="pct">—</span> a year, the slowest of 2024, 2025 and 2026. <b>Central</b>: <span data-source="metrics" data-field="value" data-where="metric=p5_central_rate_pct" data-fmt="pct">—</span> a year, the average growth of 2024, 2025 and 2026 over the same days of the year before, compounded. <b>High</b>: <span data-source="metrics" data-field="value" data-where="metric=p5_high_rate_pct" data-fmt="pct">—</span> a year, the same average over 2022–2026, which includes 2022's rebound from the pandemic years. 2021 is left out of every rate because COVID-19 depressed it. Assumes no change to the service area, population served, dispatch protocol or what the department responds to; five years of history is a short base, and the range widens with each year out.</p>
@@ -399,7 +399,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
     </div>
     <div class="ifd-grid">
       <div class="ifd-card" id="card-commit-years">
-        <h3>Time on incidents is rising with call volume, not because calls take longer</h3>
+        <h3>Committed unit hours by year, same window</h3>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">Front-line positions, measured responses only. Total committed time rose 6.7% from 2024 to 2026, less than the 8.8% rise in unit responses; the typical (median) response takes about the same time each year (14.6 to 15.0 minutes). The 2024 window includes February 29.</p>
         </details>
@@ -413,21 +413,21 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
         <p class="ifd-note" style="margin-top:var(--cds-gap-sm)">The median is the headline figure because a few very long records pull the average up. Totals and averages are kept so the hours add up.</p>
       </div>
       <div class="ifd-card ifd-wide" id="card-commit-excl">
-        <h3>Why unit records are left out</h3>
+        <h3>Unit records excluded from committed hours, by reason</h3>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">Unit records by reason. Rows marked "kept" are now counted, using the turnout fill-in or the recorded cancel time; the rest have no usable start or end, or are demonstrably wrong, and are excluded. In late May and early June 2024, <span data-source="metrics" data-field="value" data-where="metric=stale_2024" data-fmt="int">—</span> false-alarm unit records were left open overnight and closed together the next morning, adding <span data-source="metrics" data-field="value" data-where="metric=stale_2024_h" data-fmt="int">—</span> hours that did not happen; any alarm or no-emergency response committed over 4 hours is now excluded as an error. "Dispatched, no later times" and missing dispatch times jumped in 2026, which points to how the new export or reporting system writes these records rather than to missing work.</p>
         </details>
         <table data-source="committed_excl" data-row-key="reason"><thead><tr><th data-field="reason">Reason</th><th data-field="y2024" data-fmt="int" class="num">2024</th><th data-field="y2025" data-fmt="int" class="num">2025</th><th data-field="y2026" data-fmt="int" class="num">2026</th></tr></thead><tbody></tbody></table>
       </div>
       <div class="ifd-card ifd-wide" id="card-commit-units">
-        <h3>Engine 901 is committed to incidents <span data-source="committed_units" data-field="share_of_clock_pct" data-where="position=901" data-fmt="pct">—</span> of all hours, day and night</h3>
+        <h3>Committed hours by position, 2026</h3>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">"Share of all hours" is total committed hours divided by every hour in the window, around the clock. "Average turnout" is the position's mean 2026 turnout, used for the fill-in. Compare 2025 and 2026 only where the excluded share is similar in both years; 902 and 904 lost noticeably more records in 2026 than in 2025, so their changes understate 2026.</p>
         </details>
         <table data-source="committed_units" data-row-key="position"><thead><tr><th data-field="position">Position</th><th data-field="measured" data-fmt="int" class="num">Measured</th><th data-field="recorded_h" data-fmt="int" class="num">Recorded</th><th data-field="turnout_fill_h" data-fmt="int" class="num">Turnout fill-in</th><th data-field="return_h" data-fmt="int" class="num">Return</th><th data-field="return_canceled_h" data-fmt="int" class="num">Canceled return</th><th data-field="total_h" data-fmt="int" class="num">Total 2026</th><th data-field="total_2025_h" data-fmt="int" class="num">Total 2025</th><th data-field="change_pct" data-fmt="spct" class="num">Change</th><th data-field="excluded_2025_pct" data-fmt="pct" class="num">Excluded 2025</th><th data-field="excluded_2026_pct" data-fmt="pct" class="num">Excluded 2026</th><th data-field="mean_turnout_s" data-fmt="mmss" class="num">Average turnout</th><th data-field="share_of_clock_pct" data-fmt="pct" data-bar="25" class="num">Share of all hours</th></tr></thead><tbody></tbody></table>
       </div>
       <div class="ifd-card ifd-wide" id="card-p901">
-        <h3>By 2031, Engine 901 could be committed <span data-source="metrics" data-field="value" data-where="metric=p901_2031_share" data-fmt="pct">—</span> of all hours</h3>
+        <h3>Engine 901 committed hours, actual and projected to 2031</h3>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">Full calendar years, around the clock, using the same committed-hours method (recorded time plus estimated return drive). 2024 and 2025 are actual; 2026 onward is projected as 901's share of incidents (<span data-source="metrics" data-field="value" data-where="metric=p901_share_pct" data-fmt="pct">—</span> in 2026) × the five-year incident scenarios above × 901's 2026 average of <span data-source="metrics" data-field="value" data-where="metric=p901_min_per_resp" data-fmt="dec1">—</span> committed minutes per response. Holding 901's share fixed is conservative: it has been rising. Assumes no change to how calls are assigned between units.</p>
         </details>
@@ -452,7 +452,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
     </div>
     <div class="ifd-grid">
       <div class="ifd-card ifd-wide" id="card-pct">
-        <h3>Nine in ten calls get an engine within <span data-source="metrics" data-field="value" data-where="metric=resp_tot_p90" data-fmt="mmss">—</span> of dispatch</h3>
+        <h3>Response time percentiles: turnout, travel and total</h3>
         <p class="ifd-lead">Travel time misses the national benchmark of 4:00 on 90% of calls. Dispatch to first engine on scene (turnout + travel), in-area incidents.</p>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">"90% within" is the 90th percentile: the time by which nine in ten responses had arrived. Turnout and travel are measured separately; their 90th percentiles do not add up to the combined 90th percentile, because the slowest turnouts and slowest drives rarely fall on the same call. Averages do add. Measured from dispatch, these are not directly comparable to NFPA 1710 total response times, which also include call processing.</p>
@@ -462,7 +462,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
         <table data-source="turnout_split" data-row-key="type"><thead><tr><th data-field="type">Turnout by call type</th><th data-field="measured" data-fmt="int" class="num">Measured</th><th data-field="p50" data-fmt="mmss" class="num">50% within</th><th data-field="p90" data-fmt="mmss" class="num">90% within</th><th data-field="benchmark_s" data-fmt="mmss" class="num">Benchmark</th><th data-field="within_benchmark_pct" data-fmt="pct" class="num">Within benchmark</th></tr></thead><tbody></tbody></table>
       </div>
       <div class="ifd-card" id="card-fd">
-        <h3>When the first-due engine is on another call, help takes <span data-source="metrics" data-field="value" data-where="metric=fd_delta_p50_s" data-fmt="mmss">—</span> longer</h3>
+        <h3>Response time by first-due engine availability</h3>
         <p class="ifd-lead">Typical call (median). Dispatch to first engine on scene (turnout + travel), in-area incidents.</p>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">Each area has an assigned first-due engine. When it was committed elsewhere at the moment of dispatch, an engine from farther away had to cover. Time from dispatch to the first engine on scene (turnout + travel).</p>
@@ -472,12 +472,12 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
         <div class="ifd-legend" id="lg-fd"></div>
       </div>
       <div class="ifd-card" id="card-fdt">
-        <h3>The covering engine starts farther away</h3>
+        <h3>First-due engine available vs. on another call: response measures</h3>
         <p class="ifd-note">Travel within 4:00 falls sharply when the first-due engine is unavailable, because the covering unit starts farther away.</p>
         <table data-source="first_due" data-row-key="condition"><thead><tr><th data-field="condition">Condition</th><th data-field="measured" data-fmt="int" class="num">Measured</th><th data-field="p50_s" data-fmt="mmss" class="num">50% within</th><th data-field="p90_s" data-fmt="mmss" class="num">90% within</th><th data-field="travel_within_240_pct" data-fmt="pct" class="num">Travel within 4:00</th><th data-field="first_due_arrived_first_pct" data-fmt="pct" class="num">First-due arrived first</th></tr></thead><tbody></tbody></table>
       </div>
       <div class="ifd-card ifd-wide" id="card-fdarea">
-        <h3>Where it happens: <span data-source="metrics" data-field="value" data-where="metric=fda_901_share_pct" data-fmt="pct">—</span> of these delays are in 901's area</h3>
+        <h3>First-due engine on another call, by first-due area</h3>
         <p class="ifd-lead">Engine 901 was already on another call for <span data-source="metrics" data-field="value" data-where="metric=fda_901_pct" data-fmt="pct">—</span> of the incidents in its own area (<span data-source="metrics" data-field="value" data-where="metric=fda_901_n" data-fmt="int">—</span> times), and the first engine then took <span data-source="metrics" data-field="value" data-where="metric=fda_901_delta_s" data-fmt="mmss">—</span> longer to arrive.</p>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">In-area incidents, January 1 – November 28, 2026, by the area's assigned first-due engine. "First-due committed" counts incidents dispatched while that engine was on another call. Response is dispatch to first engine on scene (turnout + travel), typical call (median). A delay is shown only where at least 20 such responses were measured; 903's and 904's areas have too few. Out-of-service time for maintenance or training is not in the data. Area boundaries follow the response zone; a map needs the zone boundary files, which are not in the incident data.</p>
@@ -485,7 +485,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
         <div class="ifd-tw"><table data-source="fd_area" data-row-key="area"><thead><tr><th data-field="area">First-due area</th><th data-field="zones">Response zones</th><th data-field="incidents" data-fmt="int" class="num">Incidents</th><th data-field="committed" data-fmt="int" class="num">First-due committed</th><th data-field="committed_pct" data-fmt="pct" data-bar="15" class="num">Share of area's incidents</th><th data-field="measured_free" data-fmt="int" class="num">Measured, engine free</th><th data-field="median_free_s" data-fmt="mmss" class="num">Typical response, engine free</th><th data-field="measured_committed" data-fmt="int" class="num">Measured, engine committed</th><th data-field="median_committed_s" data-fmt="mmss" class="num">Typical response, engine committed</th><th data-field="delta_s" data-fmt="smmss" class="num">Extra time</th></tr></thead><tbody></tbody></table></div>
       </div>
       <div class="ifd-card ifd-wide" id="card-fdhour">
-        <h3>When it happens: around the clock, most often in the early afternoon</h3>
+        <h3>First-due engine on another call, by hour of day</h3>
         <p class="ifd-lead">Number of in-area incidents dispatched while the first-due engine was on another call, by hour of day, 2026.</p>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">Number of in-area incidents in 2026 dispatched while the area's first-due engine was on another call, by hour of dispatch. Between 10:00 and 22:00 it happened on <span data-source="metrics" data-field="value" data-where="metric=fdh_day_pct" data-fmt="pct">—</span> of incidents (<span data-source="metrics" data-field="value" data-where="metric=fdh_day_n" data-fmt="int">—</span> times, <span data-source="metrics" data-field="value" data-where="metric=fdh_day_share_pct" data-fmt="pct">—</span> of all cases). Whether staffing at those hours matches demand cannot be tested without the duty roster.</p>
@@ -493,7 +493,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
         <div class="ifd-chart" id="ch-fdhour" data-source="fd_hour"></div>
       </div>
       <div class="ifd-card ifd-wide" id="card-citytown">
-        <h3>Engines take longer to reach Town addresses than City ones</h3>
+        <h3>Travel time, City vs. Town</h3>
         <p class="ifd-lead">Travel only: en route to on scene, first-arriving engine.</p>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">In-area incidents, 2026, first-arriving engine, en route to on scene. City zones are numbered (1-2); Town zones begin ITH-. Town addresses are farther from the stations, so travel runs longer there.</p>
@@ -532,7 +532,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
         <table data-source="units" data-row-key="position"><thead><tr><th data-field="position">Position</th><th data-field="incidents_2025" data-fmt="int" class="num">2025</th><th data-field="incidents_2026" data-fmt="int" class="num">2026</th><th data-field="change_pct" data-fmt="spct" class="num">Change</th><th data-field="share_2026_pct" data-fmt="pct" data-bar="100" class="num">Share of all incidents</th><th data-field="medical_pct" data-fmt="pct" class="num">Medical share of its calls (illness + injury/trauma)</th></tr></thead><tbody></tbody></table>
       </div>
       <div class="ifd-card ifd-wide" id="card-mix">
-        <h3>Medical calls fall almost entirely on the four engines</h3>
+        <h3>Incident types by unit, 2026</h3>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">2026, by incident group crews recorded on scene (NERIS). Truck and Command run almost no medical calls (<span data-source="metrics" data-field="value" data-where="metric=med_931_pct" data-fmt="pct">—</span> and <span data-source="metrics" data-field="value" data-where="metric=med_963_pct" data-fmt="pct">—</span>), so medical demand — <span data-source="metrics" data-field="value" data-where="metric=medical_share_pct" data-fmt="pct">—</span> of all incidents — rests on the four engines.</p>
         </details>
@@ -554,7 +554,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
     </div>
     <div class="ifd-grid">
       <div class="ifd-card ifd-wide" id="card-crew">
-        <h3>Engine 901's crews put in the most hours on incidents</h3>
+        <h3>Crew hours by position, 2026</h3>
         <p class="ifd-lead">Crew hours = time committed × firefighters documented on the apparatus. 2026 only.</p>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">Crew hours = each apparatus's committed time × the number of personnel documented on that apparatus in the incident report, January 1 – November 28. Committed time follows the same rules as committed hours (dispatch to back in service plus the drive back to quarters). Only documented crew is counted: if a member rode but was not listed, those hours are not here. <span data-source="metrics" data-field="value" data-where="metric=crew_no_crew_resp" data-fmt="int">—</span> measured responses (<span data-source="metrics" data-field="value" data-where="metric=crew_no_crew_h" data-fmt="int">—</span> unit hours) listed no crew and are left out. This is time on incidents only; report writing, restocking, training and station duties are not included. 2026 only: earlier exports do not list personnel, so there is no year-to-year comparison. The projection assumes late-November and December calls tie up crews for about as long as the rest of the year.</p>
@@ -562,7 +562,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
         <table id="tbl-crew" data-source="crew_hours" data-row-key="position"><thead><tr><th data-field="position">Position</th><th data-field="responses_all" data-fmt="int" class="num">All responses</th><th data-field="responses" data-fmt="int" class="num">Measured</th><th data-field="committed_h" data-fmt="int" class="num">Committed hours</th><th data-field="avg_crew" data-fmt="dec1" class="num">Average crew</th><th data-field="crew_h" data-fmt="int" class="num">Crew hours</th><th data-field="share_pct" data-fmt="pct" class="num">Share</th></tr></thead><tbody></tbody></table>
       </div>
       <div class="ifd-card ifd-wide" id="card-crewgroups">
-        <h3>Public Service calls, mostly alarms, use the most crew time</h3>
+        <h3>Crew hours by incident type, 2026</h3>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">The same crew hours, by what crews recorded on scene (NERIS). Calls that bring several apparatus cost more crew time than their share of incidents suggests: Public Service, mostly fire and smoke alarms, is the largest single user of crew time. Medical calls together use <span data-source="metrics" data-field="value" data-where="metric=crew_med_share_pct" data-fmt="pct">—</span> of crew hours.</p>
         </details>
@@ -588,17 +588,17 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
   <section class="ifd-page" id="time" hidden>
     <div class="ifd-grid">
       <div class="ifd-card" id="card-hourly">
-        <h3><span data-source="metrics" data-field="value" data-where="metric=peak12_share_pct" data-fmt="pct">—</span> of calls come in a twelve-hour daytime window</h3>
+        <h3>Incidents by hour of day, 2026</h3>
         <p class="ifd-note"><span data-source="metrics" data-field="value" data-where="metric=peak12_share_pct" data-fmt="pct">—</span> of 2026 incidents fall in the shaded twelve hours. Whether staffing matches this pattern can't be tested without the duty roster.</p>
         <div class="ifd-chart" id="ch-hourly" data-source="hourly metrics"></div>
       </div>
       <div class="ifd-card" id="card-heat">
-        <h3>No day of the week is quiet</h3>
+        <h3>Incidents by day of week and hour, 2026</h3>
         <p class="ifd-note">Incidents in 2026; darker is busier.</p>
         <div class="ifd-chart" id="ch-heat" data-source="hour_dow"></div>
       </div>
       <div class="ifd-card ifd-wide" id="card-engbusy">
-        <h3>All four engines were committed at once <span data-source="metrics" data-field="value" data-where="metric=eb_all4_times" data-fmt="int">—</span> times in 2026</h3>
+        <h3>Engines committed at the same time, by year</h3>
         <p class="ifd-lead">When all four are committed, the next call has no Ithaca engine free. It lasted <span data-source="metrics" data-field="value" data-where="metric=eb_all4_avg_min" data-fmt="dec1">—</span> minutes on average and is not increasing: <span data-source="metrics" data-field="value" data-where="metric=eb_all4_times_2025" data-fmt="int">—</span> times on the same days of 2025, <span data-source="metrics" data-field="value" data-where="metric=eb_all4_times_2024" data-fmt="int">—</span> in 2024.</p>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">January 1 – November 28 each year. An engine is committed from its dispatch until it is back in service, from the CAD record (no return-drive estimate). Overlapping records for one engine are merged; alarm or no-emergency records left open over 4 hours are excluded as errors. "Times" counts each separate occasion the number of committed engines reached that level. When all four are committed, the next call has no Ithaca engine free until one clears or mutual aid arrives. In 2026 that lasted <span data-source="metrics" data-field="value" data-where="metric=eb_all4_avg_min" data-fmt="dec1">—</span> minutes on average, about once every <span data-source="metrics" data-field="value" data-where="metric=eb_all4_every_days" data-fmt="dec1">—</span> days. Counter-evidence: this is not increasing (<span data-source="metrics" data-field="value" data-where="metric=eb_all4_times_2025" data-fmt="int">—</span> times on the same days of 2025). Time out of service for maintenance or training is not in the data, so engines were available somewhat less often than shown. Truck and Command are not counted.</p>
@@ -609,7 +609,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
         <div class="ifd-tw"><table data-source="engines_busy" data-row-key="year"><thead><tr><th data-field="year" data-fmt="year">Year</th><th data-field="none_h" data-fmt="int" class="num">Hours, no engine committed</th><th data-field="one_h" data-fmt="int" class="num">One</th><th data-field="two_h" data-fmt="int" class="num">Two</th><th data-field="three_h" data-fmt="dec1" class="num">Three</th><th data-field="four_h" data-fmt="dec1" class="num">All four</th><th data-field="three_plus_pct" data-fmt="dec2" class="num">Three or more, % of all hours</th><th data-field="three_plus_times" data-fmt="int" class="num">Times three or more</th><th data-field="all_four_times" data-fmt="int" class="num">Times all four</th><th data-field="all_four_avg_min" data-fmt="dec1" class="num">Average minutes, all four</th></tr></thead><tbody></tbody></table></div>
       </div>
       <div class="ifd-card" id="card-conct">
-        <h3>Overlapping incidents rose in 2025 and have eased in 2026</h3>
+        <h3>Overlapping incidents by year</h3>
         <p class="ifd-lead">Counter-evidence: the share of incidents that overlap another has stayed about the same.</p>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">Incidents dispatched while at least one other incident was still under way. Full calendar years for 2024 and 2025; for 2026 the solid bar is the count through November 28 and the dotted outline is the projection to December 31 (2026 to date plus 2025's November 29 – December 31 count, adjusted by the change measured over the same window: <span data-source="metrics" data-field="value" data-where="metric=conc_proj_growth_pct" data-fmt="spct">—</span>). An incident is active from dispatch until the last unit clears, or the last unit is back in service where that is missing. Incidents with no end time cannot be checked; alarm or no-emergency incidents left open over 4 hours are excluded as errors. The share stays steady because incidents are clearing faster as calls increase.</p>
@@ -619,7 +619,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
         <table data-source="conc_trend" data-row-key="year"><thead><tr><th data-field="year" data-fmt="year">Year</th><th data-field="incidents_full" data-fmt="int" class="num">Incidents, full year</th><th data-field="overlapping_full" data-fmt="int" class="num">Began during another, full year</th><th data-field="share_full_pct" data-fmt="pct" class="num">Share</th><th data-field="overlapping_window" data-fmt="int" class="num">To Nov 28</th><th data-field="share_window_pct" data-fmt="pct" class="num">Share, same window</th></tr></thead><tbody></tbody></table>
       </div>
       <div class="ifd-card" id="card-concr">
-        <h3>An overlapping call alone does not slow response</h3>
+        <h3>Response time during overlapping incidents</h3>
         <p class="ifd-lead">Counter-evidence. The slowdown appears only when the overlap takes the first-due engine. Dispatch to first engine on scene (turnout + travel), in-area incidents.</p>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">Counter-evidence, refined: an overlapping call does not by itself slow response. The slowdown appears only when the overlap takes the first-due engine. Turnout + travel; <span data-source="metrics" data-field="value" data-where="metric=conc_unclassified" data-fmt="int">—</span> measured responses lacked a clear time and are not classified.</p>
@@ -634,7 +634,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
   <section class="ifd-page" id="types" hidden>
     <div class="ifd-grid">
       <div class="ifd-card ifd-wide" id="card-groups">
-        <h3>Medical calls are nearly half of all incidents</h3>
+        <h3>Incidents by type, 2026</h3>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">Incident group is what crews recorded on scene (NERIS), not what was reported at dispatch. Medical calls (illness plus injury/trauma) are <span data-source="metrics" data-field="value" data-where="metric=medical_share_pct" data-fmt="pct">—</span> of incidents. Crew time by call type is on the <a href="#workload" class="ifd-golink" data-go="workload">Workload</a> tab.</p>
         </details>
@@ -650,7 +650,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
         <div class="ifd-chart" id="ch-subtypes" data-source="subtypes" style="min-height:200px"></div>
       </div>
       <div class="ifd-card ifd-wide" id="card-alarms">
-        <h3><span data-source="metrics" data-field="value" data-where="metric=al_5plus_addr" data-fmt="int">—</span> addresses produced <span data-source="metrics" data-field="value" data-where="metric=al_5plus_pct" data-fmt="pct">—</span> of all alarm calls</h3>
+        <h3>Alarm calls by number of calls per address, 2026</h3>
         <p class="ifd-lead"><span data-source="metrics" data-field="value" data-where="metric=al_5plus_addr" data-fmt="int">—</span> addresses had five or more alarm calls each in 2026. Addresses are not shown.</p>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">Fire and smoke alarm calls (NERIS Public Service – Alarms, non-medical), January 1 – November 28, 2026: <span data-source="metrics" data-field="value" data-where="metric=al_n" data-fmt="int">—</span> calls at <span data-source="metrics" data-field="value" data-where="metric=al_addr" data-fmt="int">—</span> addresses. The ten busiest addresses account for <span data-source="metrics" data-field="value" data-where="metric=al_top10_pct" data-fmt="pct">—</span> of them, and one address had <span data-source="metrics" data-field="value" data-where="metric=al_max" data-fmt="int">—</span>. Addresses are grouped by how many alarm calls each had; no address is shown. The data does not say why each alarm went off or what kind of property it was. This suggests, but does not prove, that work with a small number of property owners could reduce alarm responses.</p>
@@ -658,21 +658,21 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
         <table data-source="alarm_repeat" data-row-key="bucket"><thead><tr><th data-field="bucket">Alarm calls at the address in 2026</th><th data-field="addresses" data-fmt="int" class="num">Addresses</th><th data-field="alarms" data-fmt="int" class="num">Alarm calls</th><th data-field="share_pct" data-fmt="pct" data-bar="100" class="num">Share of alarm calls</th></tr></thead><tbody></tbody></table>
       </div>
       <div class="ifd-card ifd-wide" id="card-areatypes">
-        <h3>Three in four incidents are in the City</h3>
+        <h3>Incident types by area: City, Town and out of district</h3>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">2026 incidents, January 1 – November 28, by what crews found on scene. The last two rows give each area's total incidents and its share of all incidents. City zones are numbered (1-2); Town zones begin ITH-; out of district includes <span data-source="metrics" data-field="value" data-where="metric=no_zone" data-fmt="int">—</span> incidents with no zone recorded.</p>
         </details>
         <table id="tbl-areatypes" data-source="area_types" data-row-key="group"><thead><tr><th data-field="group">Call type</th><th data-field="city" data-fmt="int" class="num">City</th><th data-field="town" data-fmt="int" class="num">Town</th><th data-field="ood" data-fmt="int" class="num">Out of district</th></tr></thead><tbody></tbody></table>
       </div>
       <div class="ifd-card" id="card-sf">
-        <h3>Most structure fires had 11 or fewer personnel on the report</h3>
+        <h3>Personnel on the report at structure fires, 2026</h3>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note"><span data-source="metrics" data-field="value" data-where="metric=sf_le11" data-fmt="int">—</span> of <span data-source="metrics" data-field="value" data-where="metric=sf_n" data-fmt="int">—</span> had 11 or fewer department personnel on the report. The dashed line marks the 15-person NFPA 1710 residential assignment. Many were confined cooking fires that did not need a full assignment.</p>
         </details>
         <div class="ifd-chart" id="ch-sf" data-source="sf_personnel"></div>
       </div>
       <div class="ifd-card ifd-wide" id="card-nfirs">
-        <h3>Before 2026: fire calls fell, false alarms did not</h3>
+        <h3>Incident types before 2026 (NFIRS)</h3>
         <details class="ifd-how"><summary>How this is measured</summary>
           <p class="ifd-note">NFIRS series, January 1 – November 12 each year (before the November 13, 2025 switch to NERIS). These cannot be continued into 2026: the two systems classify differently, and no crosswalk is reliable enough for a trend. Each panel has its own scale. Fire and hazardous-condition calls fell; false alarms did not.</p>
         </details>
@@ -1354,7 +1354,6 @@ function drawCalls() {
   const tot = d3.sum(cats, c => c.incidents);
   const t = document.getElementById('calls-title');
   const medN = d3.sum(cats.filter(c => c.category.startsWith('Medical')), c => c.incidents), alN = d3.sum(cats.filter(c => c.category === 'Fire alarms'), c => c.incidents);
-  if (t && medN && alN) t.textContent = 'Medical calls and fire alarms make up ' + Math.round(100 * (medN + alN) / tot) + '% of what IFD is dispatched to';
   const lines = [];
   cats.forEach(c => {
     const ts = types.filter(r => r.category === c.category);
@@ -1445,7 +1444,6 @@ function drawDispYoy() {
     [['category'], ['n2025', 'int'], ['n2026', 'int'], ['chg_vs_2025_pct', 'spct']]);
   if (ok('dispatch_yoy')) { const y = dash.data('dispatch_yoy').data, all = y.find(r => r.category === 'All incidents'), t = document.getElementById('dyoy-title');
     const up = y.filter(r => !['All incidents', 'Send E / Send N', 'Not recorded'].includes(r.category) && r.chg_vs_2025_pct != null && r.n2025 >= 100).sort((a, b) => b.chg_vs_2025_pct - a.chg_vs_2025_pct);
-    if (t && all && up.length) t.textContent = 'All incidents up ' + all.chg_vs_2025_pct.toFixed(1) + '% on 2025; ' + up[0].category.toLowerCase() + ' grew fastest, ' + up[up.length - 1].category.toLowerCase() + (up[up.length - 1].chg_vs_2025_pct < 0 ? ' fell most' : ' grew least'); }
 }
 function drawTeasers() {
   // Demand
