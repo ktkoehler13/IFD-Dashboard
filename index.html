@@ -161,6 +161,13 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
 .ifd-more{margin-top:auto;padding-top:var(--cds-gap-sm);color:var(--ifd-gold-text);font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-body)}
 .ifd-select{font:inherit;padding:2px 6px;margin-left:4px;border:1px solid var(--color-border-line);border-radius:6px;background:var(--color-bg,#fff);color:inherit}
 .ifd-golink{color:inherit;text-decoration:underline;text-decoration-color:var(--ifd-gold);text-underline-offset:3px;cursor:pointer}
+.ifd-motion{display:flex;gap:var(--cds-gap-lg);align-items:flex-start;flex-wrap:wrap}
+.ifd-motion video{width:100%;max-width:400px;aspect-ratio:4/5;height:auto;border-radius:var(--cds-radius);background:#09101a;flex:0 0 auto}
+.ifd-motion-text{flex:1 1 18rem;min-width:0}
+.ifd-motion-text p{margin:0 0 var(--cds-gap-sm);line-height:1.5}
+.ifd-motion-key{list-style:none;padding:0;margin:0 0 var(--cds-gap-sm);display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:4px var(--cds-gap-md);font-size:var(--cds-font-size-caption)}
+.ifd-motion-key .sw{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-right:.4em;vertical-align:-.05em}
+@media print{#card-motion{display:none !important}}
 </style>
 </head>
 <body>
@@ -196,6 +203,33 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
 
   <!-- SUMMARY: what IFD gets called to -->
   <section class="ifd-page" id="summary">
+    <div class="ifd-grid">
+      <div class="ifd-card ifd-wide" id="card-motion">
+        <h3>Every call in 2026, in two minutes</h3>
+        <div class="ifd-motion">
+          <video controls muted playsinline preload="metadata" poster="media/ifd-2026-timelapse-poster.jpg" aria-label="Timelapse map of Ithaca Fire Department responses, January 1 to December 6, 2026">
+            <source src="media/ifd-2026-timelapse.mp4" type="video/mp4">
+          </video>
+          <div class="ifd-motion-text">
+            <p>Each moving truck is one engine leaving its station for a call: Engine 901 from Central, 902 from East Hill, 903 from South Hill and 904 from West Hill. The counters along the bottom also include the Truck and Command, which are counted but not drawn.</p>
+            <p>Each call leaves a mark for what crews found on scene:</p>
+            <ul class="ifd-motion-key">
+              <li><span class="sw" style="background:#4d99ff"></span>Medical</li>
+              <li><span class="sw" style="background:#f2382f"></span>Public service</li>
+              <li><span class="sw" style="background:#b8b8b8"></span>Other</li>
+              <li>🔥 Fire</li>
+              <li>🛟 Rescue or vehicle crash</li>
+              <li>⚠️ Hazardous condition</li>
+            </ul>
+            <details class="ifd-how"><summary>How this is made</summary>
+              <p class="ifd-note">January 1 – December 6, 2026: 5,708 calls that an IFD engine, the Truck or Command left the station for, and 11,731 apparatus runs. The figures above run through a later date and count incidents differently, so they will not match exactly.</p>
+              <p class="ifd-note">Call type is the NERIS incident group crews recorded on scene, not the dispatch type. Motor-vehicle collisions are counted as rescues, following the department's ruling. "Other" is mostly calls coded No Emergency.</p>
+              <p class="ifd-note">For privacy, every call location is shifted a fixed 50–120 meters in a random direction, about one block, so no single home can be identified. About 1 in 7 addresses could not be matched exactly and are placed at the middle of their street or fire zone. Trucks travel in straight lines from the station, not along streets. Aerial imagery: NYS ITS Geospatial Services.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
     <div class="ifd-kpis">
       <div class="ifd-kpi"><div class="lab">Incidents, Jan 1 – Dec 12, 2026</div>
         <div class="big" data-source="metrics" data-field="value" data-where="metric=ytd_2026" data-fmt="int">—</div>
